@@ -4,7 +4,7 @@
 //! exact identity once, streams hashes from the same handle, performs bounded parsing, and checks
 //! identity/state again before producing a verdict. No external engine or network provider runs.
 
-use edy_core::{Availability, Confidence, FilePrivacyMode, Severity, Sha256Digest};
+use edy_core::{Availability, Confidence, FilePrivacyMode, Severity};
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256, Sha512};
 use std::fs::{File, OpenOptions};
