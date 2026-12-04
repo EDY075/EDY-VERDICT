@@ -24,7 +24,6 @@ pub const MAX_STORED_HEADERS: usize = 64;
 pub const MAX_HEADER_VALUE_BYTES: usize = 4096;
 pub const MAX_STORED_HEADER_BYTES: usize = 32768;
 pub const MAX_COOKIES: usize = 32;
-pub const MAX_BODY_INSPECTION_BYTES: usize = 0;
 
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct WebProviderError {
