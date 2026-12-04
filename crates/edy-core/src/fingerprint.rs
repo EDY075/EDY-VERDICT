@@ -2,8 +2,6 @@ use crate::{DomainError, ValidationErrorKind, validation};
 use serde::{Deserialize, Deserializer, Serialize};
 use std::fmt;
 
-pub const FINDING_FINGERPRINT_VERSION: &str = "FINDING_FINGERPRINT_V1";
-
 #[derive(Debug, Clone, PartialEq, Eq)]
 pub struct FindingFingerprintInput<'a> {
     pub target_kind: &'a str,
