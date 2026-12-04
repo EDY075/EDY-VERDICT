@@ -1647,10 +1647,6 @@ fn eq_path(left: &str, right: &str) -> bool {
     }
 }
 
-pub fn sha256_digest(value: &str) -> Result<Sha256Digest, FileSecurityError> {
-    Sha256Digest::new(value).map_err(|_| FileSecurityError::new(FileSecurityErrorKind::InvalidPath))
-}
-
 #[cfg(test)]
 mod tests {
     use super::*;
