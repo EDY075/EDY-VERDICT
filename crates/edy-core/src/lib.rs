@@ -31,17 +31,6 @@ pub use web::*;
 
 use serde::{Deserialize, Serialize};
 
-pub const SCHEMA_VERSION: u32 = 1;
-
-#[derive(Debug, Clone, Serialize, Deserialize, PartialEq, Eq)]
-#[serde(deny_unknown_fields)]
-pub struct Envelope<T> {
-    pub schema_version: u32,
-    pub producer_version: String,
-    pub generated_at_utc: String,
-    pub data: T,
-}
-
 #[derive(Debug, Clone, Copy, Serialize, Deserialize, PartialEq, Eq)]
 #[serde(rename_all = "snake_case")]
 pub enum Availability {
