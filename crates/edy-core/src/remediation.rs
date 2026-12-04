@@ -1,6 +1,6 @@
 use crate::{
     DomainError, EngineId, FindingFingerprint, FindingId, RemediationId, Timestamp,
-    ValidationErrorKind, VerificationId, validation,
+    ValidationErrorKind, validation,
 };
 use serde::{Deserialize, Serialize};
 use std::collections::BTreeSet;
