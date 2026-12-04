@@ -824,13 +824,6 @@ impl RemediationService {
         Ok(self.action(action_id)?.snapshot.clone())
     }
 
-    pub fn list_snapshots(&self) -> Vec<RemediationSnapshot> {
-        self.actions
-            .values()
-            .map(|value| value.snapshot.clone())
-            .collect()
-    }
-
     fn action(&self, action_id: &str) -> Result<&RuntimeAction, ServiceError> {
         self.actions.get(action_id).ok_or(ServiceError::NotFound)
     }
