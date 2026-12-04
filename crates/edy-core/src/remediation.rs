@@ -383,17 +383,6 @@ impl RemediationWorkflow {
     }
 }
 
-#[derive(Debug, Clone, Serialize, Deserialize, PartialEq, Eq)]
-#[serde(deny_unknown_fields)]
-pub struct VerificationRecord {
-    pub id: VerificationId,
-    pub remediation_id: RemediationId,
-    pub finding_id: FindingId,
-    pub at: Timestamp,
-    pub outcome: VerificationOutcome,
-    pub evidence_ids: Vec<crate::EvidenceId>,
-}
-
 pub trait RemediationExecutor {
     fn execute(&mut self, plan: &RemediationPlan) -> Result<(), String>;
 }
