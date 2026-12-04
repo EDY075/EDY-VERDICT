@@ -41,18 +41,6 @@ where
         }
     }
 
-    pub fn into_parts(self) -> (C, E, S, G, X, K, R) {
-        (
-            self.clock,
-            self.event_sink,
-            self.storage,
-            self.registry,
-            self.executor,
-            self.correlation,
-            self.reports,
-        )
-    }
-
     pub fn run_synthetic(
         &mut self,
         request: SyntheticScanRequest,
