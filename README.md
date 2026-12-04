@@ -4,6 +4,8 @@
 
 Local-first Windows security verification workbench for repositories, files, binaries, installed applications, and passive URL analysis.
 
+> **A bancada de verificação: analisa um alvo autorizado por vez e devolve um veredicto com cobertura declarada — sem monitoramento contínuo.**
+
 ![Windows](https://img.shields.io/badge/Windows-10%2F11-0078D4?style=flat-square) ![Rust](https://img.shields.io/badge/Rust-1.98-000000?style=flat-square&logo=rust) ![Tauri](https://img.shields.io/badge/Tauri-2.11-24C8DB?style=flat-square&logo=tauri&logoColor=white) ![React](https://img.shields.io/badge/React-19-149ECA?style=flat-square&logo=react) ![SQLite](https://img.shields.io/badge/SQLite-local-0F80CC?style=flat-square&logo=sqlite) ![License](https://img.shields.io/badge/License-MIT-2EA44F?style=flat-square) ![Status](https://img.shields.io/badge/Release-1.0.0--rc.1-F0A43C?style=flat-square)
 
 ![EDY VERDICT repository analysis using a bounded synthetic fixture](linkedin-post/02-repository-analysis.png)
@@ -17,6 +19,16 @@ https://github.com/user-attachments/assets/662263bc-f717-49e2-9feb-4368402be79f
 EDY VERDICT brings several security-verification workflows into one native Windows workbench. It treats every result as evidence with explicit coverage, risk, confidence, and provenance—never turning a missing check into a clean verdict.
 
 The current `1.0.0-rc.1` repository is a source release candidate. No installer or engine binary is distributed with this RC.
+
+## EDY security ecosystem — onde este projeto se encaixa
+
+| Projeto | Pergunta que responde | Onde atua | Contínuo ou sob demanda? | Saída principal |
+| --- | --- | --- | --- | --- |
+| **EDY SIEM** | O que exige atenção agora, quem é o dono, qual o próximo passo? | Centro do SOC (servidor local) | Contínuo | Decision Queue, investigação, caso |
+| **EDY Shield** | Algum arquivo crítico mudou? | Endpoint (Windows/Linux/macOS) | Contínuo | Alerta de integridade + evento para o SIEM |
+| **EDY Sentinel** | Como está a postura deste host Windows? | Desktop Windows | Contínuo | Security Score explicável + detecções |
+| **EDY VERDICT** | Este alvo (repo, arquivo, app, URL) é confiável? | Bancada Windows, alvo autorizado | Sob demanda | Veredicto com cobertura e proveniência |
+| **EDY RECON** | O que existe sobre este alvo fora da nossa rede? | Externo (OSINT) | Sob demanda | Relatório de reconhecimento autorizado |
 
 ## Highlights
 
