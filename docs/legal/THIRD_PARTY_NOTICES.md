@@ -6362,7 +6362,7 @@ IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
 DEALINGS IN THE SOFTWARE.
 
 
-## cargo: cookie 0.18.2
+## cargo: cookie 0.18.3
 Declared license: MIT OR Apache-2.0
 Source: https://github.com/SergioBenitez/cookie-rs
 
@@ -34864,7 +34864,7 @@ The files under third-party/chromium are licensed as described in
 third-party/chromium/LICENSE.
 
 
-## cargo: rustls 0.23.43
+## cargo: rustls 0.23.48
 Declared license: Apache-2.0 OR ISC OR MIT
 Source: https://github.com/rustls/rustls
 

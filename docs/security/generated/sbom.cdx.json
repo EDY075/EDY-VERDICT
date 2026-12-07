@@ -662,8 +662,8 @@
       "type": "library",
       "name": "cookie",
       "version": "0.18.2",
-      "bom-ref": "pkg:cargo/cookie@0.18.2",
-      "purl": "pkg:cargo/cookie@0.18.2",
+      "bom-ref": "pkg:cargo/cookie@0.18.3",
+      "purl": "pkg:cargo/cookie@0.18.3",
       "licenses": [
         {
           "expression": "MIT OR Apache-2.0"
@@ -672,7 +672,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "1a373e3602691c3cdea496d2f0ee5935151e6168fe87739483c463db1b2f2f87"
+          "content": "d55f2d6c30eeec7d5c6f98bd4395d4abb1895629eab97ee6522d340623615f8a"
         }
       ]
     },
@@ -3470,8 +3470,8 @@
       "type": "library",
       "name": "rustls",
       "version": "0.23.43",
-      "bom-ref": "pkg:cargo/rustls@0.23.43",
-      "purl": "pkg:cargo/rustls@0.23.43",
+      "bom-ref": "pkg:cargo/rustls@0.23.48",
+      "purl": "pkg:cargo/rustls@0.23.48",
       "licenses": [
         {
           "expression": "Apache-2.0 OR ISC OR MIT"
@@ -3480,7 +3480,7 @@
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "0283386ce02abc0151e1761d08802dfe86c173b0b494af5cbc086574e453da06"
+          "content": "86c8de8f13bac4bb046743409c751e2343621c0293a805c143ede57c5c95c3f8"
         }
       ]
     },
@@ -10329,7 +10329,7 @@
       ]
     },
     {
-      "ref": "pkg:cargo/cookie@0.18.2",
+      "ref": "pkg:cargo/cookie@0.18.3",
       "dependsOn": [
         "pkg:cargo/time@0.3.55",
         "pkg:cargo/version_check@0.9.5"
@@ -10775,7 +10775,7 @@
         "pkg:cargo/http@1.5.0",
         "pkg:cargo/hyper@1.11.1",
         "pkg:cargo/hyper-util@0.1.20",
-        "pkg:cargo/rustls@0.23.43",
+        "pkg:cargo/rustls@0.23.48",
         "pkg:cargo/tokio@1.53.1",
         "pkg:cargo/tokio-rustls@0.26.4",
         "pkg:cargo/tower-service@0.3.3"
@@ -11217,7 +11217,7 @@
         "pkg:cargo/quinn-proto@0.11.17",
         "pkg:cargo/quinn-udp@0.5.15",
         "pkg:cargo/rustc-hash@2.1.3",
-        "pkg:cargo/rustls@0.23.43",
+        "pkg:cargo/rustls@0.23.48",
         "pkg:cargo/socket2@0.6.5",
         "pkg:cargo/thiserror@2.0.20",
         "pkg:cargo/tokio@1.53.1",
@@ -11233,7 +11233,7 @@
         "pkg:cargo/rand@0.10.2",
         "pkg:cargo/rand_pcg@0.10.2",
         "pkg:cargo/rustc-hash@2.1.3",
-        "pkg:cargo/rustls@0.23.43",
+        "pkg:cargo/rustls@0.23.48",
         "pkg:cargo/slab@0.4.12",
         "pkg:cargo/thiserror@2.0.20",
         "pkg:cargo/tinyvec@1.12.0",
@@ -11338,7 +11338,7 @@
         "pkg:cargo/percent-encoding@2.3.2",
         "pkg:cargo/pin-project-lite@0.2.17",
         "pkg:cargo/quinn@0.11.11",
-        "pkg:cargo/rustls@0.23.43",
+        "pkg:cargo/rustls@0.23.48",
         "pkg:cargo/rustls-pki-types@1.15.1",
         "pkg:cargo/rustls-platform-verifier@0.7.0",
         "pkg:cargo/serde@1.0.229",
@@ -11384,7 +11384,7 @@
       ]
     },
     {
-      "ref": "pkg:cargo/rustls@0.23.43",
+      "ref": "pkg:cargo/rustls@0.23.48",
       "dependsOn": [
         "pkg:cargo/aws-lc-rs@1.18.1",
         "pkg:cargo/once_cell@1.21.4",
@@ -11404,7 +11404,7 @@
       "ref": "pkg:cargo/rustls-platform-verifier@0.7.0",
       "dependsOn": [
         "pkg:cargo/log@0.4.34",
-        "pkg:cargo/rustls@0.23.43",
+        "pkg:cargo/rustls@0.23.48",
         "pkg:cargo/windows-sys@0.59.0"
       ]
     },
@@ -11719,7 +11719,7 @@
       "ref": "pkg:cargo/tauri@2.11.5",
       "dependsOn": [
         "pkg:cargo/anyhow@1.0.104",
-        "pkg:cargo/cookie@0.18.2",
+        "pkg:cargo/cookie@0.18.3",
         "pkg:cargo/dirs@6.0.0",
         "pkg:cargo/dunce@1.0.5",
         "pkg:cargo/getrandom@0.3.4",
@@ -11805,7 +11805,7 @@
     {
       "ref": "pkg:cargo/tauri-runtime@2.11.3",
       "dependsOn": [
-        "pkg:cargo/cookie@0.18.2",
+        "pkg:cargo/cookie@0.18.3",
         "pkg:cargo/dpi@0.1.2",
         "pkg:cargo/http@1.5.0",
         "pkg:cargo/raw-window-handle@0.6.2",
@@ -11966,7 +11966,7 @@
     {
       "ref": "pkg:cargo/tokio-rustls@0.26.4",
       "dependsOn": [
-        "pkg:cargo/rustls@0.23.43",
+        "pkg:cargo/rustls@0.23.48",
         "pkg:cargo/tokio@1.53.1"
       ]
     },
@@ -12394,7 +12394,7 @@
     {
       "ref": "pkg:cargo/wry@0.55.1",
       "dependsOn": [
-        "pkg:cargo/cookie@0.18.2",
+        "pkg:cargo/cookie@0.18.3",
         "pkg:cargo/dpi@0.1.2",
         "pkg:cargo/dunce@1.0.5",
         "pkg:cargo/http@1.5.0",
